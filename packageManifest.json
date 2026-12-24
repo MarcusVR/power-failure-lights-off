@@ -2,7 +2,7 @@
   "packageName": "Power Failure Lights OFF",
   "minimumHEVersion": "2.5.3",
   "author": "Marcus Vinícius Rocha da Silva",
-  "version": "1.4.2-beta",
+  "version": "1.4.3-beta",
   "dateReleased": "2026-12-24",
   "releaseNotes": "v1.4.2-beta: Changed application menu from Automations to Apps. No changes to shutdown logic.",
   "documentationLink": "https://github.com/MarcusVR/power-failure-lights-off/blob/main/README.md",
