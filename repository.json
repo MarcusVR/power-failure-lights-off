@@ -1,0 +1,12 @@
+{
+  "author": "Marcus Vinícius Rocha da Silva",
+  "gitHubUrl": "https://github.com/MarcusVR/power-failure-lights-off",
+  "packages": [
+    {
+      "name": "Power Failure Lights OFF",
+      "category": "Convenience",
+      "location": "https://raw.githubusercontent.com/MarcusVR/power-failure-lights-off/main/packageManifest.json",
+      "description": "Power recovery light shutdown with optional read-only power diagnostics."
+    }
+  ]
+}
