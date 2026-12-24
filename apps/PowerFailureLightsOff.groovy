@@ -1,5 +1,5 @@
 /*
- * Power Failure Lights OFF v1.4.2-beta
+ * Power Failure Lights OFF v1.4.3-beta
  * Developer: Marcus Vinícius Rocha da Silva
  * Copyright (c) 2026 Marcus Vinícius Rocha da Silva
  * SPDX-License-Identifier: MIT
