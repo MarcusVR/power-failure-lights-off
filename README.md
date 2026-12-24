@@ -1,6 +1,6 @@
 # Power Failure Lights OFF
 
-**Version:** 1.4.0-beta.1 (experimental)  
+**Version:** 1.4.1-beta (experimental)  
 **Developer:** Marcus Vinícius Rocha da Silva  
 **License:** MIT  
 **Target tested by user log only:** Hubitat C-8 Pro, platform beta 2.5.3.158. **The app itself has not been tested on the hub.**
