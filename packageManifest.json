@@ -4,7 +4,7 @@
   "author": "Marcus Vinícius Rocha da Silva",
   "version": "1.4.2-beta",
   "dateReleased": "2026-12-24",
-  "releaseNotes": "Experimental beta. powerRecovery event subscription and physical behavior require validation on C-8 Pro 2.5.3.158.",
+  "releaseNotes": "v1.4.2-beta: Changed application menu from Automations to Apps. No changes to shutdown logic.",
   "documentationLink": "https://github.com/MarcusVR/power-failure-lights-off/blob/main/README.md",
   "apps": [
     {
