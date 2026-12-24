@@ -11,7 +11,7 @@ definition(
     author: "Marcus Vinícius Rocha da Silva",
     description: "Turn selected switches OFF after powerRecovery, with optional indicator corroboration",
     category: "Convenience",
-    menu: "Automations",
+    menu: "Apps",
     iconUrl: "", iconX2Url: "",
     importUrl: "https://raw.githubusercontent.com/MarcusVR/power-failure-lights-off/main/apps/PowerFailureLightsOff.groovy",
     documentationLink: "https://github.com/MarcusVR/power-failure-lights-off/blob/main/README.md",
